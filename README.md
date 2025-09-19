@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hola, soy Edward Jimenez 👋
 
 <!--
 **Borknagar89/Borknagar89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+💻 Soy ingeniero de sistemas (computación) desde 2018, egresado de la Universidad Católica de Colombia.
+
+🔨 Actualmente trabajo en un compañia que ofrece multiples servicios a un producto donde he aprendido muchas habilidades blandas pero tambien tecnicas. 
+
+📋 He trabajado con lenguajes de programacion como PHP puro, Vue 2 y Node, conocimientos en Python y Typescript en Vue 2, adema de usar bases de datos como MySQL y PostgreSQL. Conocimientos de AWS en EC2 y RDS.
+
+💡 Actualmente me encuentro aprendiendo Vue 3 con Vite.
